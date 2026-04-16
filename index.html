@@ -1,0 +1,1760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Roindi Furnitures | Premium Furniture Store Kenya</title>
+    <meta name="description" content="Roindi Furnitures - Premium furniture store in Kenya. Quality TV stands, beds, sofas, dining sets, tables, and dressing tables. Order via WhatsApp for delivery nationwide.">
+    <meta name="keywords" content="furniture Kenya, TV stands, beds, sofas, dining sets, coffee tables, dressing tables, Roindi Furnitures, Ruiru furniture">
+    <meta name="author" content="Roindi Furnitures">
+    <meta property="og:title" content="Roindi Furnitures | Premium Furniture Store Kenya">
+    <meta property="og:description" content="Quality furniture delivered nationwide. Shop our collection of TV stands, beds, sofas, dining sets, and more.">
+    <meta property="og:type" content="website">
+    <meta name="robots" content="index, follow">
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%232e7d32'/><text x='50' y='70' font-size='50' text-anchor='middle' fill='white' font-weight='bold'>R</text></svg>">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #fafaf9;
+            color: #1e1e1e;
+            overflow-x: hidden;
+        }
+
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2e7d32;
+            border-radius: 5px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 32px;
+        }
+
+        /* Header */
+        .top-bar {
+            background: #1a2c1a;
+            color: #e0e0e0;
+            padding: 10px 0;
+            font-size: 13px;
+        }
+        .top-bar .container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .contact-info span {
+            margin-right: 25px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .contact-info span:hover {
+            color: #6fbf4c;
+        }
+        .contact-info i, .social-icons i {
+            margin-right: 8px;
+            color: #6fbf4c;
+        }
+        .whatsapp-btn {
+            background: #25D366;
+            padding: 5px 15px;
+            border-radius: 30px;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+            display: inline-block;
+        }
+        .whatsapp-btn:hover {
+            background: #128C7E;
+        }
+
+        .main-nav {
+            background: white;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 32px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        .logo h1 {
+            font-size: 28px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #2e7d32, #4caf50);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .nav-links {
+            display: flex;
+            gap: 35px;
+            list-style: none;
+        }
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 600;
+            color: #2c2c2c;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+        .nav-links a:hover, .nav-links a.active {
+            color: #2e7d32;
+        }
+        .nav-icons {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+        .nav-icons i {
+            font-size: 20px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .cart-icon {
+            position: relative;
+        }
+        .cart-count {
+            position: absolute;
+            top: -10px;
+            right: -12px;
+            background: #2e7d32;
+            color: white;
+            font-size: 11px;
+            border-radius: 50%;
+            width: 18px;
+            height: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .menu-toggle {
+            display: none;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, rgba(0,0,0,0.4), rgba(0,0,0,0.5)), url('https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1600');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            padding: 120px 0;
+            position: relative;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(46,125,50,0.2), rgba(0,0,0,0.4));
+            z-index: 1;
+        }
+        .hero .container {
+            position: relative;
+            z-index: 2;
+        }
+        .hero h2 {
+            font-size: 56px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+            animation: fadeInUp 1s ease;
+        }
+        .hero p {
+            font-size: 18px;
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+            margin-bottom: 30px;
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+        .hero-features {
+            display: flex;
+            gap: 30px;
+            margin: 40px 0;
+            flex-wrap: wrap;
+            animation: fadeInUp 1s ease 0.4s both;
+        }
+        .feature {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(10px);
+            padding: 10px 24px;
+            border-radius: 50px;
+            transition: transform 0.3s ease;
+        }
+        .feature:hover {
+            transform: translateY(-3px);
+            background: rgba(255,255,255,0.3);
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Filter Section */
+        .filter-section {
+            background: white;
+            padding: 15px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .filter-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .search-box {
+            flex: 1;
+            max-width: 350px;
+            position: relative;
+        }
+        .search-box input {
+            width: 100%;
+            padding: 10px 20px 10px 45px;
+            border: 2px solid #e0e0e0;
+            border-radius: 50px;
+            font-size: 14px;
+        }
+        .search-box input:focus {
+            outline: none;
+            border-color: #2e7d32;
+        }
+        .search-box i {
+            position: absolute;
+            left: 18px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #999;
+        }
+        .category-filter {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .filter-btn {
+            padding: 8px 20px;
+            border: 2px solid #e0e0e0;
+            background: white;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: 0.3s;
+            font-weight: 500;
+            font-size: 14px;
+        }
+        .filter-btn:hover, .filter-btn.active {
+            background: #2e7d32;
+            border-color: #2e7d32;
+            color: white;
+        }
+        .subcategory-filter {
+            display: none;
+            gap: 10px;
+            flex-wrap: wrap;
+            padding: 12px 0 5px 0;
+            margin-top: 10px;
+            border-top: 1px solid #e0e0e0;
+        }
+        .subcategory-filter.active {
+            display: flex;
+        }
+        .subfilter-btn {
+            padding: 5px 16px;
+            border: 1px solid #ddd;
+            background: #f5f5f5;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 13px;
+            transition: 0.3s;
+        }
+        .subfilter-btn:hover, .subfilter-btn.active {
+            background: #2e7d32;
+            color: white;
+            border-color: #2e7d32;
+        }
+
+        /* Products Grid */
+        .products-section {
+            padding: 50px 0;
+        }
+        .products-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 35px;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .products-count {
+            color: #666;
+            font-size: 14px;
+        }
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .product-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            transition: all 0.3s;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            cursor: pointer;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .sale-badge, .new-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: linear-gradient(135deg, #d32f2f, #ff6b6b);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 50px;
+            font-size: 11px;
+            font-weight: bold;
+            z-index: 2;
+        }
+        .new-badge {
+            left: auto;
+            right: 15px;
+            background: #4caf50;
+        }
+        .product-img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+        }
+        .product-info {
+            padding: 20px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .product-category {
+            color: #2e7d32;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .product-title {
+            font-weight: 700;
+            font-size: 18px;
+            margin-bottom: 8px;
+            line-height: 1.3;
+        }
+        .product-subcategory {
+            font-size: 13px;
+            color: #888;
+            margin-bottom: 12px;
+        }
+        .price {
+            margin: 12px 0;
+        }
+        .old-price {
+            text-decoration: line-through;
+            color: #999;
+            margin-right: 12px;
+            font-size: 14px;
+        }
+        .current-price {
+            font-size: 22px;
+            font-weight: 800;
+            color: #2e7d32;
+        }
+        .view-details {
+            display: inline-block;
+            margin-top: auto;
+            color: #2e7d32;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        /* WhatsApp Order Modal */
+        .whatsapp-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.8);
+            z-index: 4000;
+            justify-content: center;
+            align-items: center;
+        }
+        .whatsapp-modal-content {
+            background: white;
+            width: 90%;
+            max-width: 550px;
+            border-radius: 25px;
+            padding: 30px;
+            animation: slideUp 0.3s ease;
+        }
+        .whatsapp-modal-content h3 {
+            color: #2e7d32;
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+        .whatsapp-modal-content input, .whatsapp-modal-content textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-family: inherit;
+            font-size: 14px;
+        }
+        .whatsapp-modal-content input:focus, .whatsapp-modal-content textarea:focus {
+            outline: none;
+            border-color: #2e7d32;
+        }
+        .whatsapp-modal-content textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+        .modal-buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .send-btn {
+            flex: 1;
+            background: #25D366;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .cancel-btn {
+            flex: 1;
+            background: #666;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        @keyframes slideUp {
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        /* Image Gallery Modal */
+        .image-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.9);
+            z-index: 3000;
+            justify-content: center;
+            align-items: center;
+        }
+        .image-modal-content {
+            max-width: 90%;
+            max-height: 90%;
+            position: relative;
+        }
+        .image-modal-content img {
+            width: 100%;
+            height: auto;
+            max-height: 80vh;
+            object-fit: contain;
+        }
+        .close-image-modal {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            color: white;
+            font-size: 40px;
+            cursor: pointer;
+        }
+        .gallery-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0,0,0,0.5);
+            color: white;
+            padding: 15px;
+            cursor: pointer;
+            font-size: 24px;
+            border-radius: 50%;
+        }
+        .gallery-prev {
+            left: -60px;
+        }
+        .gallery-next {
+            right: -60px;
+        }
+
+        /* Page Content */
+        .page-content {
+            padding: 80px 0;
+            background: white;
+        }
+        .page-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .page-header h1 {
+            font-size: 42px;
+            color: #2e7d32;
+            margin-bottom: 15px;
+        }
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+        .about-text p {
+            margin-bottom: 20px;
+            line-height: 1.8;
+            color: #555;
+        }
+        .about-image img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .location-card {
+            background: #f5f5f5;
+            padding: 30px;
+            border-radius: 20px;
+            margin-top: 40px;
+            text-align: center;
+        }
+        .privacy-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .privacy-content h2 {
+            color: #2e7d32;
+            margin: 30px 0 15px;
+        }
+        .privacy-content p {
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        /* Product Detail Modal */
+        .product-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.8);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+            overflow-y: auto;
+        }
+        .product-modal-content {
+            background: white;
+            width: 90%;
+            max-width: 1000px;
+            border-radius: 25px;
+            padding: 30px;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+        }
+        .close-modal {
+            position: absolute;
+            top: 20px;
+            right: 25px;
+            font-size: 35px;
+            cursor: pointer;
+            color: #999;
+            transition: 0.3s;
+        }
+        .close-modal:hover {
+            color: #d32f2f;
+        }
+        .product-detail-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        .detail-img {
+            width: 100%;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+        .gallery-thumbnails {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+        .gallery-thumb {
+            width: 70px;
+            height: 70px;
+            object-fit: cover;
+            border-radius: 8px;
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: 0.3s;
+        }
+        .gallery-thumb:hover, .gallery-thumb.active {
+            border-color: #2e7d32;
+        }
+        .detail-title {
+            font-size: 28px;
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+        .detail-category {
+            color: #2e7d32;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        .detail-price {
+            margin: 20px 0;
+        }
+        .variant-select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            margin: 15px 0;
+            font-family: inherit;
+        }
+        .detail-description {
+            margin: 20px 0;
+            line-height: 1.6;
+            color: #555;
+        }
+        .detail-features {
+            list-style: none;
+            margin: 15px 0;
+        }
+        .detail-features li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .add-to-cart-detail {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, #2e7d32, #4caf50);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .whatsapp-order {
+            background: #25D366;
+            margin-top: 10px;
+        }
+
+        /* Cart Modal */
+        .cart-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.6);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+        }
+        .cart-modal-content {
+            background: white;
+            width: 90%;
+            max-width: 550px;
+            border-radius: 25px;
+            padding: 30px;
+            max-height: 85vh;
+            overflow-y: auto;
+        }
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .cart-total {
+            font-size: 24px;
+            font-weight: 800;
+            margin: 20px 0;
+            text-align: right;
+        }
+        .whatsapp-checkout {
+            width: 100%;
+            background: #25D366;
+            color: white;
+            padding: 14px;
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        /* Footer */
+        footer {
+            background: #0a1a0a;
+            color: #ccc;
+            padding: 60px 0 20px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        .footer-col h4 {
+            color: white;
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+        .footer-col p, .footer-col a {
+            color: #aaa;
+            text-decoration: none;
+            line-height: 1.8;
+            display: block;
+            margin-bottom: 8px;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+        .footer-col a:hover, .footer-col p:hover {
+            color: #6fbf4c;
+            transform: translateX(5px);
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #2a3a2a;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 20px;
+            }
+            .nav-links {
+                display: none;
+            }
+            .nav-links.active {
+                display: flex;
+                flex-direction: column;
+                position: absolute;
+                top: 70px;
+                left: 0;
+                width: 100%;
+                background: white;
+                padding: 30px;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+                z-index: 999;
+            }
+            .menu-toggle {
+                display: block;
+            }
+            .filter-container {
+                flex-direction: column;
+            }
+            .search-box {
+                max-width: 100%;
+            }
+            .product-detail-grid {
+                grid-template-columns: 1fr;
+            }
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+            .hero h2 {
+                font-size: 32px;
+            }
+            .gallery-prev, .gallery-next {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container">
+            <div class="contact-info">
+                <span onclick="window.location.href='tel:0719173039'"><i class="fas fa-phone-alt"></i> 0719 173 039</span>
+                <span onclick="window.open('https://wa.me/254719173039', '_blank')"><i class="fab fa-whatsapp"></i> 0719 173 039</span>
+                <span><i class="fas fa-envelope"></i> info@roindifurnitures.com</span>
+                <span><i class="fas fa-map-marker-alt"></i> Gwakairu, Ruiru, Kiambu</span>
+            </div>
+            <div>
+                <a href="https://wa.me/254719173039" target="_blank" class="whatsapp-btn"><i class="fab fa-whatsapp"></i> Order on WhatsApp</a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <h1><i class="fas fa-chair"></i> Roindi Furnitures</h1>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a data-page="home" class="active">Home</a></li>
+                <li><a data-page="about">About Us</a></li>
+                <li><a data-page="privacy">Privacy Policy</a></li>
+            </ul>
+            <div class="nav-icons">
+                <div class="cart-icon" id="cartIcon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+                <div class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Page Content -->
+    <div id="homePage">
+        <section class="hero">
+            <div class="container">
+                <div data-aos="fade-up">
+                    <h2>Transform Your Home<br>with Elegance</h2>
+                    <p>Discover premium furniture crafted for comfort, durability, and timeless style.</p>
+                    <div class="hero-features">
+                        <div class="feature"><i class="fab fa-whatsapp"></i> WhatsApp Ordering</div>
+                        <div class="feature"><i class="fas fa-map-marker-alt"></i> Gwakairu, Ruiru</div>
+                        <div class="feature"><i class="fas fa-tools"></i> Quality Guaranteed</div>
+                        <div class="feature"><i class="fas fa-truck"></i> Nationwide Delivery</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="filter-section">
+            <div class="container">
+                <div class="filter-container">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="searchInput" placeholder="Search furniture...">
+                    </div>
+                    <div class="category-filter" id="categoryFilters"></div>
+                </div>
+                <div class="subcategory-filter" id="subcategoryFilters"></div>
+            </div>
+        </div>
+
+        <section class="products-section">
+            <div class="container">
+                <div class="products-header">
+                    <h2 style="font-size: 32px;">Our Premium Collection</h2>
+                    <div class="products-count" id="productsCount">Loading...</div>
+                </div>
+                <div class="products-grid" id="productsGrid"></div>
+            </div>
+        </section>
+    </div>
+
+    <!-- About Page -->
+    <div id="aboutPage" style="display: none;">
+        <div class="page-content">
+            <div class="container">
+                <div class="page-header">
+                    <h1><i class="fas fa-store"></i> About Roindi Furnitures</h1>
+                    <p>Your Trusted Furniture Partner Since 2015</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>Roindi Furnitures is a premier furniture store based in <strong>Gwakairu, Kiambu, near Ruiru</strong>. We have been serving Kenyan homes and businesses with high-quality, durable, and stylish furniture for over 8 years.</p>
+                        <p>Our journey began with a simple mission: to provide Kenyans with access to premium furniture at affordable prices without compromising on quality. Today, we supply furniture to customers across the country, delivering elegance and comfort to every home.</p>
+                        <p>What sets us apart is our commitment to craftsmanship and customer satisfaction. Every piece in our collection is carefully selected to ensure it meets our high standards of durability, design, and value.</p>
+                        <p><strong>We supply furniture everywhere in Kenya!</strong> Whether you're in Nairobi, Mombasa, Kisumu, Nakuru, or anywhere else, we deliver directly to your doorstep.</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="images/about-showroom.jpg" alt="Roindi Furnitures Showroom" onerror="this.src='https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg?auto=compress&cs=tinysrgb&w=800'">
+                    </div>
+                </div>
+                <div class="location-card">
+                    <i class="fas fa-map-marker-alt" style="font-size: 40px; color: #2e7d32; margin-bottom: 15px; display: inline-block;"></i>
+                    <h3>Visit Our Showroom</h3>
+                    <p><strong>Gwakairu, Ruiru, Kiambu County</strong><br>
+                    Along Eastern Bypass, near Ruiru Town<br>
+                    Open: Monday - Saturday: 8:00 AM - 7:00 PM<br>
+                    Sunday: 10:00 AM - 4:00 PM</p>
+                    <p onclick="window.location.href='tel:0719173039'"><i class="fas fa-phone"></i> Call us: 0719 173 039<br>
+                    <span onclick="window.open('https://wa.me/254719173039', '_blank')"><i class="fab fa-whatsapp"></i> WhatsApp: 0719 173 039</span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Privacy Policy Page -->
+    <div id="privacyPage" style="display: none;">
+        <div class="page-content">
+            <div class="container">
+                <div class="page-header">
+                    <h1><i class="fas fa-shield-alt"></i> Privacy Policy</h1>
+                    <p>How We Protect Your Information</p>
+                </div>
+                <div class="privacy-content">
+                    <h2>1. Information We Collect</h2>
+                    <p>When you place an order through our website, we collect personal information including your name, phone number, delivery address, and order details. This information is used solely to process and fulfill your order.</p>
+                    
+                    <h2>2. How We Use Your Information</h2>
+                    <p>We use your information to process orders, communicate with you about your order, and improve our services. We do not share your personal information with third parties for marketing purposes.</p>
+                    
+                    <h2>3. Order Processing</h2>
+                    <p>All orders are processed through WhatsApp to ensure secure and direct communication. Your payment details are never stored on our website. We use WhatsApp's secure platform for order confirmation and communication.</p>
+                    
+                    <h2>4. Data Security</h2>
+                    <p>We implement appropriate security measures to protect your personal information. Your data is stored locally in your browser and is not transmitted to our servers. Order details are only shared via WhatsApp with our authorized representatives.</p>
+                    
+                    <h2>5. Your Rights</h2>
+                    <p>You have the right to request access to your personal data, request corrections, or request deletion of your information. Contact us via WhatsApp or phone for any privacy-related concerns.</p>
+                    
+                    <h2>6. Contact Us</h2>
+                    <p>If you have questions about this privacy policy, please contact us at:<br>
+                    <span onclick="window.location.href='tel:0719173039'">Phone: 0719 173 039</span><br>
+                    <span onclick="window.open('https://wa.me/254719173039', '_blank')">WhatsApp: 0719 173 039</span><br>
+                    Email: info@roindifurnitures.com</p>
+                    
+                    <p style="margin-top: 30px; font-size: 12px; color: #888;">Last updated: March 2025</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" class="product-modal">
+        <div class="product-modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="productDetailContent"></div>
+        </div>
+    </div>
+
+    <!-- Image Gallery Modal -->
+    <div id="imageModal" class="image-modal">
+        <div class="image-modal-content">
+            <span class="close-image-modal">&times;</span>
+            <img id="modalImage" src="" alt="Gallery Image">
+            <div class="gallery-nav gallery-prev" id="galleryPrev"><i class="fas fa-chevron-left"></i></div>
+            <div class="gallery-nav gallery-next" id="galleryNext"><i class="fas fa-chevron-right"></i></div>
+        </div>
+    </div>
+
+    <!-- Cart Modal -->
+    <div id="cartModal" class="cart-modal">
+        <div class="cart-modal-content">
+            <h2><i class="fas fa-shopping-bag"></i> Your Cart</h2>
+            <div id="cartItems"></div>
+            <div class="cart-total" id="cartTotal"></div>
+            <button class="whatsapp-checkout" id="whatsappCheckoutBtn"><i class="fab fa-whatsapp"></i> Send Order via WhatsApp</button>
+        </div>
+    </div>
+
+    <!-- WhatsApp Order Modal -->
+    <div id="whatsappModal" class="whatsapp-modal">
+        <div class="whatsapp-modal-content">
+            <h3><i class="fab fa-whatsapp"></i> Complete Your Order</h3>
+            <p>Please provide your details to send order via WhatsApp</p>
+            <input type="text" id="customerName" placeholder="Your Full Name" required>
+            <input type="tel" id="customerPhone" placeholder="Your Phone Number" required>
+            <textarea id="customerLocation" placeholder="Delivery Location (Street, Building, Landmark)" rows="2" required></textarea>
+            <textarea id="orderDescription" placeholder="Additional Details / Special Instructions (Optional)" rows="3"></textarea>
+            <div class="modal-buttons">
+                <button class="send-btn" id="confirmWhatsappSend"><i class="fab fa-whatsapp"></i> Send Order</button>
+                <button class="cancel-btn" id="cancelWhatsappSend"><i class="fas fa-times"></i> Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4><i class="fas fa-chair"></i> Roindi Furnitures</h4>
+                    <p>Premium furniture store in Kenya since 2015. We supply quality furniture everywhere in Kenya.</p>
+                    <p><strong>Location:</strong> Gwakairu, Ruiru, Kiambu</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a data-page="about">About Us</a>
+                    <a data-page="privacy">Privacy Policy</a>
+                    <a href="https://wa.me/254719173039" target="_blank">Order on WhatsApp</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p onclick="window.location.href='tel:0719173039'"><i class="fas fa-phone"></i> 0719 173 039</p>
+                    <p onclick="window.open('https://wa.me/254719173039', '_blank')"><i class="fab fa-whatsapp"></i> 0719 173 039</p>
+                    <p><i class="fas fa-envelope"></i> info@roindifurnitures.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Gwakairu, Ruiru, Kiambu</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <a href="https://www.facebook.com/share/16cx6v33BF/" target="_blank"><i class="fab fa-facebook"></i> Facebook</a>
+                    <a href="https://www.instagram.com/roindifurnitureinteriors" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+                    <a href="https://www.tiktok.com/@roindifurniture" target="_blank"><i class="fab fa-tiktok"></i> TikTok</a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2025 Roindi Furnitures — All Rights Reserved. Proudly serving Kenya from Gwakairu, Ruiru.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+
+        // TV Stand Images
+        const tvStandImages = {
+            // 4ft TV Stands - Price 7000
+            '4ft_1': { main: 'images/IMG_6511.jpg', gallery: ['images/IMG_6511.jpg', 'images/IMG_6515.jpg', 'images/IMG_6533.jpg'] },
+            '4ft_2': { main: 'images/IMG_6520.jpg', gallery: ['images/IMG_6520.jpg', 'images/IMG_6525.jpg', 'images/IMG_6487.jpg', 'images/IMG_6494.jpg'] },
+            
+            // 5ft TV Stands - Price 13000
+            '5ft_1': { main: 'images/IMG_6501.jpg', gallery: ['images/IMG_6501.jpg', 'images/IMG_6503.jpg', 'images/IMG_6504.jpg'] },
+            '5ft_2': { main: 'images/IMG_6535.jpg', gallery: ['images/IMG_6535.jpg', 'images/IMG_6538.jpg', 'images/IMG_6542.jpg', 'images/IMG_6545.jpg'] },
+            '5ft_3': { main: 'images/IMG_6548.jpg', gallery: ['images/IMG_6548.jpg', 'images/IMG_6551.jpg', 'images/IMG_6556.jpg', 'images/IMG_6549.jpg'] },
+            '5ft_4': { main: 'images/IMG_6563.jpg', gallery: ['images/IMG_6563.jpg', 'images/IMG_6567.jpg', 'images/IMG_6569.jpg'] },
+            '5ft_5': { main: 'images/IMG_6573.jpg', gallery: ['images/IMG_6573.jpg', 'images/IMG_6576.jpg', 'images/IMG_6580.jpg', 'images/IMG_6575.jpg'] },
+            '5ft_6': { main: 'images/IMG_6583.jpg', gallery: ['images/IMG_6583.jpg', 'images/IMG_6587.jpg', 'images/IMG_6589.jpg', 'images/IMG_6592.jpg'] },
+            '5ft_7': { main: 'images/IMG_6598.jpg', gallery: ['images/IMG_6598.jpg', 'images/IMG_6603.jpg', 'images/IMG_6606.jpg', 'images/IMG_6610.jpg'] },
+            '5ft_8': { main: 'images/IMG_6619.jpg', gallery: ['images/IMG_6619.jpg', 'images/IMG_6622.jpg', 'images/IMG_6626.jpg', 'images/IMG_6624.jpg'] },
+            '5ft_9': { main: 'images/bima.jpg', gallery: ['images/bima.jpg'] },
+            '5ft_10': { main: 'images/tdown.jpg', gallery: ['images/tdown.jpg'] },
+            
+            // 6ft TV Stands - Price 15000
+            '6ft_1': { main: 'images/IMG_6632.jpg', gallery: ['images/IMG_6632.jpg', 'images/IMG_6635.jpg', 'images/IMG_6639.jpg'] },
+            '6ft_2': { main: 'images/IMG_6640.jpg', gallery: ['images/IMG_6640.jpg', 'images/IMG_6644.jpg', 'images/IMG_6645.jpg', 'images/IMG_6647.jpg'] },
+            '6ft_3': { main: 'images/IMG_6651.jpg', gallery: ['images/IMG_6651.jpg', 'images/IMG_6655.jpg', 'images/IMG_6658.jpg'] },
+            '6ft_4': { main: 'images/IMG_6659.jpg', gallery: ['images/IMG_6659.jpg', 'images/IMG_6666.jpg', 'images/IMG_6668.jpg', 'images/IMG_6671.jpg'] },
+            '6ft_5': { main: 'images/IMG_6676.jpg', gallery: ['images/IMG_6676.jpg', 'images/IMG_6673.jpg', 'images/IMG_6679.jpg', 'images/IMG_6680.jpg', 'images/IMG_6682.jpg'] },
+            '6ft_6': { main: 'images/china.jpg', gallery: ['images/china.jpg'] },
+            
+            // Curved TV Stand with Fireplace
+            'curved_fire': { main: 'images/firee.jpg', gallery: ['images/firee.jpg'] }
+        };
+
+        // Round Coffee Table Images - UPDATED with ll.jpg for all C3
+        const roundCoffeeTableImages = {
+            'round_1': { main: 'images/IMG_6692.jpg', gallery: ['images/IMG_6692.jpg', 'images/IMG_6687.jpg', 'images/IMG_6694.jpg', 'images/ll.jpg'] },
+            'round_2': { main: 'images/IMG_6709.jpg', gallery: ['images/IMG_6709.jpg', 'images/IMG_6698.jpg', 'images/IMG_6703.jpg', 'images/IMG_6704.jpg', 'images/IMG_6708.jpg'] },
+            'round_3': { main: 'images/IMG_6719.jpg', gallery: ['images/IMG_6719.jpg', 'images/IMG_6714.jpg', 'images/IMG_6713.jpg'] },
+            'round_4': { main: 'images/IMG_6730.jpg', gallery: ['images/IMG_6730.jpg', 'images/IMG_6722.jpg', 'images/IMG_6726.jpg', 'images/IMG_6729.jpg'] },
+            'round_5': { main: 'images/IMG_6746.jpg', gallery: ['images/IMG_6746.jpg', 'images/IMG_6740.jpg', 'images/IMG_6744.jpg', 'images/IMG_6747.jpg'] },
+            'round_6': { main: 'images/IMG_6754.jpg', gallery: ['images/IMG_6754.jpg', 'images/IMG_6750.jpg', 'images/IMG_6755.jpg'] }
+        };
+
+        const squareBambooImages = {
+            main: 'images/IMG_6763.jpg',
+            gallery: ['images/IMG_6763.jpg', 'images/IMG_6758.jpg', 'images/IMG_6762.jpg']
+        };
+
+        const squareCoffeeImages = {
+            'sq_c5': { main: 'images/IMG_6765.jpg', gallery: ['images/IMG_6765.jpg', 'images/IMG_6764.jpg', 'images/IMG_6766.jpg', 'images/IMG_6768.jpg', 'images/IMG_6770.jpg'] },
+            'sq_diamond': { main: 'images/IMG_6781.jpg', gallery: ['images/IMG_6781.jpg', 'images/IMG_6776.jpg', 'images/IMG_6775.jpg', 'images/IMG_6783.jpg'] },
+            'sq_c5_2': { main: 'images/IMG_6789.jpg', gallery: ['images/IMG_6789.jpg', 'images/IMG_6788.jpg', 'images/IMG_6787.jpg'] }
+        };
+
+        // Marble Tables Images
+        const marbleTableImages = {
+            'c3': { main: 'images/c3.jpg', gallery: ['images/c3.jpg'] },
+            'gold_black': { main: 'images/cc3.jpg', gallery: ['images/cc3.jpg'] },
+            'c1': { main: 'images/moxi.jpg', gallery: ['images/moxi.jpg'] },
+            'c3_2': { main: 'images/ccc.jpg', gallery: ['images/ccc.jpg'] },
+            'c2': { main: 'images/ccc4.jpg', gallery: ['images/ccc4.jpg'] }
+        };
+
+        // Wardrobe Images
+        const wardrobeImages = {
+            'ward1': { main: 'images/wad1.jpg', gallery: ['images/wad1.jpg'] },
+            'ward2': { main: 'images/wad2.jpg', gallery: ['images/wad2.jpg'] },
+            'ward3': { main: 'images/ward3.jpg', gallery: ['images/ward3.jpg'] },
+            'ward4': { main: 'images/wad3.jpg', gallery: ['images/wad3.jpg'] },
+            'ward5': { main: 'images/wad4.jpg', gallery: ['images/wad4.jpg'] },
+            'simple': { main: 'images/simple4.jpg', gallery: ['images/simple4.jpg'] }
+        };
+
+        // Dining Set Images
+        const diningSetImages = {
+            'dining_1': { main: 'images/din1.jpg', gallery: ['images/din1.jpg', 'images/din2.jpg', 'images/din3.jpg'] },
+            'dining_2': { main: 'images/dine1.jpg', gallery: ['images/dine1.jpg', 'images/dine2.jpg', 'images/dine3.jpg'] }
+        };
+
+        // Complete Product Database
+        const products = [
+            // TV Stands - 4ft (2 items) - Price 7000
+            { id: 1, name: "4ft TV Stand", category: "tv-stands", subcategory: "4ft TV Stands", variants: ["4ft"], prices: { "4ft": 7000 }, img: tvStandImages['4ft_1'].main, galleryImages: tvStandImages['4ft_1'].gallery, sale: false, description: "Elegant 4ft TV stand with modern design and sturdy construction.", features: ["Modern design", "Sturdy construction", "Easy assembly", "Durable finish"] },
+            { id: 2, name: "4ft TV Stand", category: "tv-stands", subcategory: "4ft TV Stands", variants: ["4ft"], prices: { "4ft": 7000 }, img: tvStandImages['4ft_2'].main, galleryImages: tvStandImages['4ft_2'].gallery, sale: false, description: "Stylish 4ft TV stand with ample storage space.", features: ["Ample storage", "Stylish design", "Sturdy frame", "Easy to clean"] },
+            
+            // TV Stands - 5ft (10 items) - Price 13000
+            { id: 3, name: "5ft TV Stand", category: "tv-stands", subcategory: "5ft TV Stands", variants: ["5ft"], prices: { "5ft": 13000 }, img: tvStandImages['5ft_1'].main, galleryImages: tvStandImages['5ft_1'].gallery, sale: false, description: "Spacious 5ft TV stand with elegant glass shelves.", features: ["Glass shelves", "Spacious design", "Cable management", "Modern look"] },
+            { id: 4, name: "5ft TV Stand", category: "tv-stands", subcategory: "5ft TV Stands", variants: ["5ft"], prices: { "5ft": 13000 }, img: tvStandImages['5ft_2'].main, galleryImages: tvStandImages['5ft_2'].gallery, sale: false, description: "Elegant 5ft wooden TV stand with rich finish.", features: ["Solid wood", "Rich finish", "Multiple compartments", "Durable"] },
+            { id: 5, name: "5ft TV Stand", category: "tv-stands", subcategory: "5ft TV Stands", variants: ["5ft"], prices: { "5ft": 13000 }, img: tvStandImages['5ft_3'].main, galleryImages: tvStandImages['5ft_3'].gallery, sale: false, description: "Premium 5ft TV stand with complete storage.", features: ["Complete storage", "Premium finish", "Cable management", "Modern design"] },
+            { id: 6, name: "5ft TV Stand", category: "tv-stands", subcategory: "5ft TV Stands", variants: ["5ft"], prices: { "5ft": 13000 }, img: tvStandImages['5ft_4'].main, galleryImages: tvStandImages['5ft_4'].gallery, sale: false, description: "Contemporary 5ft TV stand with unique design.", features: ["Tempered glass", "Modern design", "Easy assembly", "Durable"] },
+            { id: 7, name: "5ft TV Stand", category: "tv-stands", subcategory: "5ft TV Stands", variants: ["5ft"], prices: { "5ft": 13000 }, img: tvStandImages['5ft_5'].main, galleryImages: tvStandImages['5ft_5'].gallery, sale: false, description: "Rustic 5ft wooden TV stand with natural finish.", features: ["Natural wood", "Rustic design", "Ample storage", "Handcrafted"] },
+            { id: 8, name: "5ft TV Stand", category: "tv-stands", subcategory: "5ft TV Stands", variants: ["5ft"], prices: { "5ft": 13000 }, img: tvStandImages['5ft_6'].main, galleryImages: tvStandImages['5ft_6'].gallery, sale: false, description: "Modern 5ft glass TV stand with sleek design.", features: ["Tempered glass", "Sleek design", "Cable management", "Modern look"] },
+            { id: 9, name: "5ft TV Stand", category: "tv-stands", subcategory: "5ft TV Stands", variants: ["5ft"], prices: { "5ft": 13000 }, img: tvStandImages['5ft_7'].main, galleryImages: tvStandImages['5ft_7'].gallery, sale: false, description: "Elegant 5ft entertainment center with ample storage.", features: ["Ample storage", "Elegant design", "Sturdy construction", "Beautiful finish"] },
+            { id: 10, name: "5ft TV Stand", category: "tv-stands", subcategory: "5ft TV Stands", variants: ["5ft"], prices: { "5ft": 13000 }, img: tvStandImages['5ft_8'].main, galleryImages: tvStandImages['5ft_8'].gallery, sale: false, description: "Premium 5ft TV stand with modern aesthetic.", features: ["Modern aesthetic", "Premium materials", "Cable management", "Sturdy"] },
+            { id: 11, name: "5ft TV Stand", category: "tv-stands", subcategory: "5ft TV Stands", variants: ["5ft"], prices: { "5ft": 13000 }, img: tvStandImages['5ft_9'].main, galleryImages: tvStandImages['5ft_9'].gallery, sale: false, description: "Stylish 5ft TV stand with contemporary design.", features: ["Contemporary design", "Sturdy build", "Elegant finish", "Ample space"] },
+            { id: 12, name: "5ft TV Stand T Down", category: "tv-stands", subcategory: "5ft TV Stands", variants: ["5ft"], prices: { "5ft": 15000 }, img: tvStandImages['5ft_10'].main, galleryImages: tvStandImages['5ft_10'].gallery, sale: false, isNew: true, description: "Premium 5ft T down TV stand with unique design.", features: ["T down design", "Premium finish", "Ample storage", "Modern aesthetic"] },
+            
+            // TV Stands - 6ft (6 items) - Price 15000
+            { id: 13, name: "6ft TV Stand", category: "tv-stands", subcategory: "6ft TV Stands", variants: ["6ft"], prices: { "6ft": 15000 }, img: tvStandImages['6ft_1'].main, galleryImages: tvStandImages['6ft_1'].gallery, sale: false, description: "Large 6ft glass TV stand for entertainment systems.", features: ["Extra large", "Tempered glass", "Heavy duty", "Modern design"] },
+            { id: 14, name: "6ft TV Stand", category: "tv-stands", subcategory: "6ft TV Stands", variants: ["6ft"], prices: { "6ft": 15000 }, img: tvStandImages['6ft_2'].main, galleryImages: tvStandImages['6ft_2'].gallery, sale: false, description: "Luxury 6ft wooden TV stand with premium finish.", features: ["Luxury finish", "Premium wood", "Ample storage", "Elegant"] },
+            { id: 15, name: "6ft TV Stand", category: "tv-stands", subcategory: "6ft TV Stands", variants: ["6ft"], prices: { "6ft": 15000 }, img: tvStandImages['6ft_3'].main, galleryImages: tvStandImages['6ft_3'].gallery, sale: false, description: "Ultimate 6ft entertainment center with complete storage.", features: ["Complete solution", "Premium materials", "Cable management", "Modern aesthetic"] },
+            { id: 16, name: "6ft TV Stand", category: "tv-stands", subcategory: "6ft TV Stands", variants: ["6ft"], prices: { "6ft": 15000 }, img: tvStandImages['6ft_4'].main, galleryImages: tvStandImages['6ft_4'].gallery, sale: false, description: "Elegant 6ft TV stand with curved design.", features: ["Curved design", "Elegant finish", "Ample storage", "Sturdy"] },
+            { id: 17, name: "6ft TV Stand", category: "tv-stands", subcategory: "6ft TV Stands", variants: ["6ft"], prices: { "6ft": 15000 }, img: tvStandImages['6ft_5'].main, galleryImages: tvStandImages['6ft_5'].gallery, sale: false, description: "Premium 6ft entertainment center with modern features.", features: ["Modern features", "Premium finish", "Cable management", "Spacious design"] },
+            { id: 18, name: "6ft TV Stand", category: "tv-stands", subcategory: "6ft TV Stands", variants: ["6ft"], prices: { "6ft": 15000 }, img: tvStandImages['6ft_6'].main, galleryImages: tvStandImages['6ft_6'].gallery, sale: false, description: "Classic 6ft TV stand with elegant design.", features: ["Classic design", "Sturdy construction", "Elegant finish", "Ample storage"] },
+            
+            // Curved TV Stand
+            { id: 19, name: "Curved TV Stand", category: "tv-stands", subcategory: "Curved TV Stands", variants: ["5ft", "6ft"], prices: { "5ft": 19000, "6ft": 22000 }, img: "images/fire.jpg", galleryImages: ["images/fire.jpg"], sale: false, description: "Beautiful curved TV stand with elegant design.", features: ["Curved design", "Premium finish", "Ample storage", "Elegant appearance"] },
+            { id: 20, name: "Semi Curved TV Stand", category: "tv-stands", subcategory: "Curved TV Stands", variants: ["5ft", "6ft"], prices: { "5ft": 17000, "6ft": 19000 }, img: "images/curv.jpg", galleryImages: ["images/curv.jpg"], sale: false, description: "Elegant semi-curved TV stand with modern design.", features: ["Semi-curved design", "Modern aesthetic", "Ample storage", "Premium finish"] },
+            { id: 21, name: "Curved TV Stand with Fireplace", category: "tv-stands", subcategory: "Curved TV Stands", variants: ["5ft"], prices: { "5ft": 22000 }, img: tvStandImages['curved_fire'].main, galleryImages: tvStandImages['curved_fire'].gallery, sale: false, isNew: true, description: "Beautiful curved TV stand with built-in fireplace effect.", features: ["Fireplace design", "Curved shape", "Premium finish", "Elegant appearance"] },
+            
+            // Round Coffee Tables - UPDATED PRICES
+            { id: 22, name: "Round Coffee Table - C3", category: "tables", subcategory: "Round Coffee Tables", variants: ["23 inches", "26 inches"], prices: { "23 inches": 7000, "26 inches": 7000 }, img: roundCoffeeTableImages['round_1'].main, galleryImages: roundCoffeeTableImages['round_1'].gallery, sale: false, description: "Elegant round coffee table with modern design.", features: ["Modern design", "Sturdy construction", "Easy to clean", "Elegant finish"] },
+            { id: 23, name: "Round Coffee Table - X PRO", category: "tables", subcategory: "Round Coffee Tables", variants: ["23 inches", "26 inches"], prices: { "23 inches": 10000, "26 inches": 10000 }, img: roundCoffeeTableImages['round_2'].main, galleryImages: roundCoffeeTableImages['round_2'].gallery, sale: false, description: "Stylish X PRO round coffee table.", features: ["Unique design", "Premium materials", "Sturdy base", "Modern look"] },
+            { id: 24, name: "Round Coffee Table - X Pro", category: "tables", subcategory: "Round Coffee Tables", variants: ["23 inches", "26 inches"], prices: { "23 inches": 10000, "26 inches": 10000 }, img: roundCoffeeTableImages['round_3'].main, galleryImages: roundCoffeeTableImages['round_3'].gallery, sale: false, description: "Contemporary round coffee table.", features: ["Contemporary design", "Quality materials", "Durable", "Easy maintenance"] },
+            { id: 25, name: "Round Coffee Table - X Pro", category: "tables", subcategory: "Round Coffee Tables", variants: ["23 inches", "26 inches"], prices: { "23 inches": 10000, "26 inches": 10000 }, img: roundCoffeeTableImages['round_4'].main, galleryImages: roundCoffeeTableImages['round_4'].gallery, sale: false, description: "Premium X Pro round coffee table.", features: ["Premium design", "Timeless appeal", "Sturdy construction", "Beautiful finish"] },
+            { id: 26, name: "Round Coffee Table - C3", category: "tables", subcategory: "Round Coffee Tables", variants: ["23 inches", "26 inches"], prices: { "23 inches": 7000, "26 inches": 7000 }, img: roundCoffeeTableImages['round_5'].main, galleryImages: roundCoffeeTableImages['round_5'].gallery, sale: false, description: "Elegant C3 round coffee table.", features: ["Elegant design", "Modern aesthetics", "Quality materials", "Easy to clean"] },
+            { id: 27, name: "Round Coffee Table - C1", category: "tables", subcategory: "Round Coffee Tables", variants: ["23 inches", "26 inches"], prices: { "23 inches": 7000, "26 inches": 7000 }, img: roundCoffeeTableImages['round_6'].main, galleryImages: roundCoffeeTableImages['round_6'].gallery, sale: false, description: "Classic C1 round coffee table.", features: ["Classic design", "Premium finish", "Sturdy", "Beautiful"] },
+            
+            // Square Bamboo Table
+            { id: 28, name: "Square Bamboo Table", category: "tables", subcategory: "Square Bamboo Tables", variants: ["Standard"], prices: { "Standard": 5000 }, img: squareBambooImages.main, galleryImages: squareBambooImages.gallery, sale: false, description: "Eco-friendly square bamboo table.", features: ["Eco-friendly", "Sustainable material", "Modern design", "Lightweight"] },
+            
+            // Square Coffee Tables - UPDATED PRICES
+            { id: 29, name: "Square Coffee Table - SQ C5", category: "tables", subcategory: "Square Coffee Tables", variants: ["Standard"], prices: { "Standard": 8000 }, img: squareCoffeeImages['sq_c5'].main, galleryImages: squareCoffeeImages['sq_c5'].gallery, sale: false, description: "Modern square coffee table with clean lines.", features: ["Clean lines", "Elegant finish", "Sturdy construction", "Modern design"] },
+            { id: 30, name: "Square Coffee Table - Diamond Single", category: "tables", subcategory: "Square Coffee Tables", variants: ["Standard"], prices: { "Standard": 4500 }, img: squareCoffeeImages['sq_diamond'].main, galleryImages: squareCoffeeImages['sq_diamond'].gallery, sale: false, description: "Unique diamond angle design square coffee table.", features: ["Unique design", "Diamond angle", "Premium materials", "Eye-catching"] },
+            { id: 31, name: "Square Coffee Table - SQ C5", category: "tables", subcategory: "Square Coffee Tables", variants: ["Standard"], prices: { "Standard": 8000 }, img: squareCoffeeImages['sq_c5_2'].main, galleryImages: squareCoffeeImages['sq_c5_2'].gallery, sale: false, description: "Elegant square coffee table.", features: ["Elegant design", "Premium finish", "Sturdy", "Beautiful"] },
+            
+            // Glass Tables
+            { id: 32, name: "Square Coffee Table (Glass Top CQC5)", category: "tables", subcategory: "Glass Tables", variants: ["Standard"], prices: { "Standard": 11000 }, img: "images/IMG_202.jpg", galleryImages: ["images/IMG_202.jpg"], sale: false, description: "Elegant square glass coffee table.", features: ["Glass top", "Square design", "Elegant", "Modern"] },
+            { id: 33, name: "Round Coffee Table (Glass Top) - Pro T7", category: "tables", subcategory: "Glass Tables", variants: ["Standard"], prices: { "Standard": 13000 }, img: "images/IMG_203.jpg", galleryImages: ["images/IMG_203.jpg"], sale: false, description: "Premium glass top round coffee table.", features: ["Glass top", "Premium design", "Modern", "Elegant"] },
+            { id: 34, name: "Glass Coffee Table - C1", category: "tables", subcategory: "Glass Tables", variants: ["Standard"], prices: { "Standard": 11000 }, img: "images/IMG_204.jpg", galleryImages: ["images/IMG_204.jpg"], sale: false, description: "Classic glass top coffee table.", features: ["Glass top", "Classic design", "Affordable", "Stylish"] },
+            
+            // Marble Tables - NEW
+            { id: 35, name: "Marble Table 3Pc C3", category: "tables", subcategory: "Marble Tables", variants: ["3Pc Set"], prices: { "3Pc Set": 15000 }, img: marbleTableImages['c3'].main, galleryImages: marbleTableImages['c3'].gallery, sale: false, isNew: true, description: "Elegant 3-piece marble table set with C3 design.", features: ["Marble top", "3-piece set", "Elegant design", "Premium finish"] },
+            { id: 36, name: "Marble Table 3Pc Gold/Black", category: "tables", subcategory: "Marble Tables", variants: ["3Pc Set"], prices: { "3Pc Set": 15000 }, img: marbleTableImages['gold_black'].main, galleryImages: marbleTableImages['gold_black'].gallery, sale: false, isNew: true, description: "Stunning gold and black marble table set.", features: ["Gold/Black finish", "Marble top", "3-piece set", "Luxurious"] },
+            { id: 37, name: "Marble Table 3Pc C1", category: "tables", subcategory: "Marble Tables", variants: ["3Pc Set"], prices: { "3Pc Set": 12000 }, img: marbleTableImages['c1'].main, galleryImages: marbleTableImages['c1'].gallery, sale: false, isNew: true, description: "Classic C1 marble table set.", features: ["C1 design", "Marble top", "3-piece set", "Elegant"] },
+            { id: 38, name: "Marble Table 3Pc C3", category: "tables", subcategory: "Marble Tables", variants: ["3Pc Set"], prices: { "3Pc Set": 15000 }, img: marbleTableImages['c3_2'].main, galleryImages: marbleTableImages['c3_2'].gallery, sale: false, isNew: true, description: "Premium C3 marble table set.", features: ["C3 design", "Marble top", "3-piece set", "Premium quality"] },
+            { id: 39, name: "Marble Table 3Pc C2", category: "tables", subcategory: "Marble Tables", variants: ["3Pc Set"], prices: { "3Pc Set": 13000 }, img: marbleTableImages['c2'].main, galleryImages: marbleTableImages['c2'].gallery, sale: false, isNew: true, description: "Elegant C2 marble table set.", features: ["C2 design", "Marble top", "3-piece set", "Beautiful finish"] },
+            
+            // Drum Table
+            { id: 40, name: "Drum Table", category: "tables", subcategory: "Drum Tables", variants: ["Standard"], prices: { "Standard": 15000 }, img: "images/IMG_211.jpg", galleryImages: ["images/IMG_211.jpg"], sale: false, description: "Unique drum table that adds character to any room.", features: ["Unique design", "Sturdy construction", "Eye-catching", "Durable"] },
+            
+            // Console Tables - UPDATED PRICE
+            { id: 41, name: "Console Table (Royal)", category: "tables", subcategory: "Console Tables", variants: ["Standard"], prices: { "Standard": 15000 }, img: "images/console.jpg", galleryImages: ["images/console.jpg"], sale: false, description: "Royal console table for elegant entryways.", features: ["Royal design", "Elegant finish", "Sturdy", "Beautiful"] },
+            { id: 42, name: "Tri-stand Console Table", category: "tables", subcategory: "Console Tables", variants: ["Standard"], prices: { "Standard": 13000 }, img: "images/tri2.jpg", galleryImages: ["images/tri2.jpg", "images/tri1.jpg"], sale: false, description: "Modern tri-stand console table.", features: ["Tri-stand design", "Modern", "Sturdy", "Elegant"] },
+            { id: 43, name: "Modern Design Table 6ft", category: "tables", subcategory: "Modern Tables", variants: ["6ft"], prices: { "6ft": 16000 }, img: "images/t1.jpg", galleryImages: ["images/t1.jpg", "images/t2.jpg", "images/t3.jpg", "images/t4.jpg", "images/t5.jpg", "images/t6.jpg", "images/t7.jpg"], sale: false, description: "Modern design table. Choose from 7 different styles.", features: ["Modern design", "6ft length", "Multiple styles", "Beautiful finish"] },
+            
+            // Center Tables - UPDATED PRICE
+            { id: 44, name: "Square Center Table", category: "tables", subcategory: "Center Tables", variants: ["Standard"], prices: { "Standard": 22000 }, img: "images/s2.jpg", galleryImages: ["images/s2.jpg", "images/s3.jpg"], sale: false, description: "Elegant square center table.", features: ["Square design", "Centerpiece", "Elegant", "Sturdy"] },
+            { id: 45, name: "Depressed Center Table", category: "tables", subcategory: "Center Tables", variants: ["Style 1", "Style 2", "Style 3", "Style 4"], prices: { "Style 1": 11000, "Style 2": 11000, "Style 3": 11000, "Style 4": 11000 }, img: "images/dep0.jpg", galleryImages: ["images/dep0.jpg", "images/dep1.jpg", "images/dep2.jpg", "images/dep3.jpg"], sale: false, description: "Unique depressed center table. Choose from 4 different styles.", features: ["Depressed design", "Multiple styles", "Unique", "Eye-catching"] },
+            
+            // Dining Sets
+            { id: 46, name: "Elegant Dining Set", category: "dining", subcategory: "Dining Sets", variants: ["4-Seater","6-Seater", "8-Seater"], prices: { "4-Seater": 35000,"6-Seater": 45000, "8-Seater": 55000 }, img: diningSetImages['dining_1'].main, galleryImages: diningSetImages['dining_1'].gallery, sale: false, isNew: true, description: "Elegant dining set perfect for family meals and entertaining guests.", features: ["Solid wood construction", "Elegant design", "Comfortable seats", "Durable finish"] },
+            { id: 47, name: "Premium Dining Set", category: "dining", subcategory: "Dining Sets", variants: ["4-Seater","6-Seater", "8-Seater", "10-Seater"], prices: { "4-Seater": 35000,"6-Seater": 45000, "8-Seater": 55000, "10-Seater": 75000 }, img: diningSetImages['dining_2'].main, galleryImages: diningSetImages['dining_2'].gallery, sale: true, oldPrice: { "4-Seater": 80000, "6-Seater": 80000, "8-Seater": 95000, "10-Seater": 110000 }, description: "Premium dining set with luxurious finish and superior comfort.", features: ["Premium materials", "Luxurious finish", "Superior comfort", "Long-lasting durability"] },
+            
+            // Shoe Rack
+            { id: 48, name: "Shoe Rack 4x6", category: "extra", subcategory: "Shoeracks", variants: ["4x6"], prices: { "4x6": 18000 }, img: "images/rack.jpg", galleryImages: ["images/rack.jpg"], sale: false, isNew: true, description: "Spacious 4x6 shoe rack for organized storage.", features: ["4x6 design", "Ample storage", "Sturdy", "Organized"] },
+            
+            // Wardrobes - NEW with installation option
+            { id: 49, name: "Wardrobe", category: "wardrobes", subcategory: "Wardrobes", variants: ["Portable", "Installation"], prices: { "Portable": 29500, "Installation": 32500 }, img: wardrobeImages['ward1'].main, galleryImages: wardrobeImages['ward1'].gallery, sale: false, isNew: true, description: "Elegant wardrobe with ample storage space. Choose between portable or installation option.", features: ["Ample storage", "Elegant design", "Durable construction", "Beautiful finish"] },
+            { id: 50, name: "Wardrobe", category: "wardrobes", subcategory: "Wardrobes", variants: ["Portable", "Installation"], prices: { "Portable": 25000, "Installation": 28000 }, img: wardrobeImages['ward2'].main, galleryImages: wardrobeImages['ward2'].gallery, sale: false, isNew: true, description: "Stylish wardrobe with modern design.", features: ["Modern design", "Ample storage", "Sturdy", "Elegant finish"] },
+            { id: 51, name: "Wardrobe", category: "wardrobes", subcategory: "Wardrobes", variants: ["Portable", "Installation"], prices: { "Portable": 27000, "Installation": 30000 }, img: wardrobeImages['ward3'].main, galleryImages: wardrobeImages['ward3'].gallery, sale: false, isNew: true, description: "Premium wardrobe with spacious compartments.", features: ["Spacious compartments", "Premium finish", "Durable", "Elegant"] },
+            { id: 52, name: "Wardrobe", category: "wardrobes", subcategory: "Wardrobes", variants: ["Portable", "Installation"], prices: { "Portable": 30000, "Installation": 33000 }, img: wardrobeImages['ward4'].main, galleryImages: wardrobeImages['ward4'].gallery, sale: false, isNew: true, description: "Luxury wardrobe with elegant design.", features: ["Luxury design", "Ample storage", "Premium materials", "Beautiful finish"] },
+            { id: 53, name: "Wardrobe", category: "wardrobes", subcategory: "Wardrobes", variants: ["Portable", "Installation"], prices: { "Portable": 35000, "Installation": 38000 }, img: wardrobeImages['ward5'].main, galleryImages: wardrobeImages['ward5'].gallery, sale: false, isNew: true, description: "Premium luxury wardrobe with extra storage.", features: ["Extra storage", "Luxury finish", "Premium materials", "Elegant design"] },
+            { id: 54, name: "Simple Wardrobe", category: "wardrobes", subcategory: "Wardrobes", variants: ["Portable", "Installation"], prices: { "Portable": 18000, "Installation": 21000 }, img: wardrobeImages['simple'].main, galleryImages: wardrobeImages['simple'].gallery, sale: false, isNew: true, description: "Simple yet functional wardrobe for everyday use.", features: ["Simple design", "Functional", "Sturdy", "Affordable"] },
+            
+            // Beds
+            { id: 55, name: "Kid Double Decker Bed", category: "beds", subcategory: "Bunk Beds", variants: ["3x4"], prices: { "3x4": 28000 }, img: "images/double.jpg", galleryImages: ["images/double.jpg"], sale: false, description: "Safe and sturdy double decker bed for kids.", features: ["Safety rails", "Sturdy ladder", "Space-saving", "Durable"] },
+            { id: 56, name: "Kid Double Decker with Drawer", category: "beds", subcategory: "Bunk Beds", variants: ["3x4"], prices: { "3x4": 35000 }, img: "images/bed1.jpg", galleryImages: ["images/bed1.jpg", "images/bed2.jpg", "images/bed3.jpg", "images/bed4.jpg"], sale: false, description: "Double decker bed with built-in storage drawer.", features: ["Storage drawer", "Multiple styles", "Safety rails", "Space-saving"] },
+            { id: 57, name: "Moket Bed Blue", category: "beds", subcategory: "Moket Beds", variants: ["5x6"], prices: { "5x6": 35000 }, img: "images/blue.jpg", galleryImages: ["images/blue.jpg"], sale: false, description: "Beautiful blue moket bed.", features: ["Elegant design", "Sturdy frame", "Beautiful finish", "Comfortable"] },
+            { id: 58, name: "Moket Bed King Size", category: "beds", subcategory: "Moket Beds", variants: ["5x6"], prices: { "5x6": 40000 }, img: "images/king-green.jpg", galleryImages: ["images/king-green.jpg"], sale: false, description: "Luxurious king-size moket bed.", features: ["King size", "Luxurious", "Premium materials", "Elegant"] },
+            { id: 59, name: "Moket Bed Grey", category: "beds", subcategory: "Moket Beds", variants: ["5x6"], prices: { "5x6": 40000 }, img: "images/grey.jpg", galleryImages: ["images/grey.jpg"], sale: false, description: "Elegant grey moket bed.", features: ["Modern design", "Grey finish", "Sturdy", "Comfortable"] },
+            { id: 60, name: "Moket Bed Ash", category: "beds", subcategory: "Moket Beds", variants: ["5x6"], prices: { "5x6": 35000 }, img: "images/ash-gray.jpg", galleryImages: ["images/ash-gray.jpg"], sale: false, description: "Beautiful ash finish moket bed.", features: ["Ash finish", "Elegant", "Sturdy", "Comfortable"] },
+            { id: 61, name: "Moket Bed Green", category: "beds", subcategory: "Moket Beds", variants: ["5x6"], prices: { "5x6": 35000 }, img: "images/mocket.jpg", galleryImages: ["images/mocket.jpg"], sale: false, description: "Stylish green moket bed.", features: ["Green finish", "Stylish", "Durable", "Comfortable"] },
+            { id: 62, name: "Mahogany Double Decker", category: "beds", subcategory: "Bunk Beds", variants: ["3.5x4"], prices: { "3.5x4": 28000 }, img: "images/double.jpg", galleryImages: ["images/double.jpg"], sale: false, description: "Beautiful mahogany double decker bed.", features: ["Mahogany finish", "Safety rails", "Sturdy ladder", "Elegant"] },
+            { id: 63, name: "King Size Chester Bed with Storage", category: "beds", subcategory: "King Size Beds", variants: ["King"], prices: { "King": 80000 }, img: "images/chester.jpg", galleryImages: ["images/chester.jpg"], sale: true, oldPrice: { "King": 100000 }, description: "Luxurious Chester bed with ample storage.", features: ["Chester design", "Storage options", "Premium materials", "Luxurious"] },
+            
+            // Sofas & Seats
+            { id: 64, name: "5-Seater L Shape Blue", category: "sofas", subcategory: "L-Shape Sofas", variants: ["5-Seater"], prices: { "5-Seater": 50000 }, img: "images/l-blue.jpg", galleryImages: ["images/l-blue.jpg"], sale: false, description: "Beautiful blue L-shape sofa.", features: ["Blue finish", "L-shape design", "Comfortable", "Durable"] },
+            { id: 65, name: "L Seat 5-Seater Grey", category: "sofas", subcategory: "L-Shape Sofas", variants: ["5-Seater"], prices: { "5-Seater": 50000 }, img: "images/l-gray1.jpg", galleryImages: ["images/l-gray1.jpg", "images/l-gray2.jpg"], sale: false, description: "Stylish grey L-seat sofa.", features: ["Grey finish", "L-seat design", "Modern", "Comfortable"] },
+            { id: 66, name: "Bubble Seat L Shape", category: "sofas", subcategory: "L-Shape Sofas", variants: ["5-Seater"], prices: { "5-Seater": 45000 }, img: "images/bubble1.jpg", galleryImages: ["images/bubble1.jpg", "images/bubble2.jpg", "images/couch.jpg", "images/cc.jpg"], sale: true, oldPrice: { "5-Seater": 60000 }, description: "Unique bubble seat L-shape sofa.", features: ["Bubble seat design", "Unique", "Comfortable", "Stylish"] },
+            { id: 67, name: "Conference Seats (Red)", category: "sofas", subcategory: "Conference Seats", variants: ["Each"], prices: { "Each": 6000 }, img: "images/conf.jpg", galleryImages: ["images/conf.jpg"], sale: false, description: "Red conference seats perfect for office settings.", features: ["Red finish", "Conference style", "Comfortable", "Professional"] },
+            { id: 68, name: "5-Seater Double Layered Back", category: "sofas", subcategory: "5-Seater Sofas", variants: ["5-Seater"], prices: { "5-Seater": 70000 }, img: "images/IMG-260.jpg", galleryImages: ["images/IMG-260.jpg"], sale: false, description: "Elegant double layered back sofa.", features: ["Double layered back", "Elegant", "Comfortable", "Premium"] },
+            { id: 69, name: "Brown Simple Set Sofa", category: "sofas", subcategory: "Sofa Sets", variants: ["Set"], prices: { "Set": 50000 }, img: "images/simple.jpg", galleryImages: ["images/simple.jpg"], sale: false, description: "Classic brown simple sofa set.", features: ["Brown finish", "Simple design", "Comfortable", "Timeless"] },
+            { id: 70, name: "Green Jungle Sofa", category: "sofas", subcategory: "Sofa Sets", variants: ["Set"], prices: { "Set": 50000 }, img: "images/sofa-jungle.jpg", galleryImages: ["images/sofa-jungle.jpg"], sale: false, description: "Beautiful green jungle-inspired sofa.", features: ["Green finish", "Jungle design", "Unique", "Comfortable"] },
+            { id: 71, name: "Comfy Couch (5-Seater L-Shape)", category: "sofas", subcategory: "L-Shape Sofas", variants: ["5-Seater"], prices: { "5-Seater": 55000 }, img: "images/l.jpg", galleryImages: ["images/l.jpg"], sale: false, isNew: true, description: "Ultra comfortable L-shape couch perfect for relaxation.", features: ["Ultra comfortable", "L-shape design", "Plush cushions", "Modern style"] },
+            { id: 72, name: "Wing Sofa L-Shape", category: "sofas", subcategory: "L-Shape Sofas", variants: ["5-Seater"], prices: { "5-Seater": 50000 }, img: "images/black.jpg", galleryImages: ["images/black.jpg"], sale: false, description: "Elegant wing sofa with L-shape design.", features: ["Wing design", "Elegant finish", "Comfortable", "Stylish"] },
+            { id: 73, name: "6-Seater Rift Couch", category: "sofas", subcategory: "6-Seater Sofas", variants: ["6-Seater"], prices: { "6-Seater": 60000 }, img: "images/rift.jpg", galleryImages: ["images/rift.jpg"], sale: false, isNew: true, description: "Spacious 6-seater rift couch for large families.", features: ["Spacious", "6-seater", "Comfortable", "Modern design"] },
+            { id: 74, name: "Rift Couch (3-Seater)", category: "sofas", subcategory: "3-Seater Sofas", variants: ["3-Seater"], prices: { "3-Seater": 27000 }, img: "images/rift3.jpg", galleryImages: ["images/rift3.jpg"], sale: false, description: "Comfortable 3-seater rift couch.", features: ["Comfortable", "3-seater", "Modern", "Durable"] },
+            
+            // Dressing Tables
+            { id: 75, name: "Single Drawer Dressing Table", category: "dressing", subcategory: "Single Drawer", variants: ["Standard"], prices: { "Standard": 18000 }, img: "images/single1.jpg", galleryImages: ["images/single1.jpg"], sale: false, description: "Elegant single drawer dressing table.", features: ["Single drawer", "Elegant design", "Mirror included", "Sturdy"] },
+            { id: 76, name: "5 Drawers Dressing Table", category: "dressing", subcategory: "5 Drawers", variants: ["Standard"], prices: { "Standard": 18000 }, img: "images/5draw.jpg", galleryImages: ["images/5draw.jpg"], sale: false, description: "Practical 5 drawer dressing table.", features: ["5 drawers", "Ample storage", "Sturdy", "Practical"] },
+            { id: 77, name: "Egg Shape Dressing Table", category: "dressing", subcategory: "Egg Shape", variants: ["Standard"], prices: { "Standard": 18000 }, img: "images/egg.jpg", galleryImages: ["images/egg.jpg"], sale: false, description: "Unique egg-shaped dressing table.", features: ["Egg shape design", "Unique", "Ample storage", "Beautiful"] },
+            { id: 78, name: "4 Drawers + Shelf Dressing Table", category: "dressing", subcategory: "4 Drawers", variants: ["Standard"], prices: { "Standard": 18000 }, img: "images/4draw.jpg", galleryImages: ["images/4draw.jpg"], sale: false, description: "Dressing table with 4 drawers and shelf.", features: ["4 drawers", "Shelf included", "Ample storage", "Practical"] },
+            { id: 79, name: "Double Drawer Dressing Table", category: "dressing", subcategory: "Double Drawer", variants: ["Standard"], prices: { "Standard": 10000 }, img: "images/doubleD.jpg", galleryImages: ["images/doubleD.jpg"], sale: true, oldPrice: { "Standard": 15000 }, description: "Practical double drawer dressing table.", features: ["Double drawer", "Practical", "Sturdy", "Affordable"] },
+            
+            // Extra Items
+            { id: 80, name: "Makeup Stool", category: "extra", subcategory: "Stools", variants: ["Standard"], prices: { "Standard": 3500 }, img: "images/makeup.jpg", galleryImages: ["images/makeup.jpg"], sale: false, description: "Comfortable makeup stool.", features: ["Comfortable", "Stylish", "Durable", "Perfect for dressing table"] },
+            { id: 81, name: "Study Desk Set", category: "extra", subcategory: "Study Desks", variants: ["Style 1", "Style 2", "Style 3"], prices: { "Style 1": 15000, "Style 2": 15000, "Style 3": 15000 }, img: "images/desk0.jpg", galleryImages: ["images/desk0.jpg", "images/desk2.jpg", "images/desk3.jpg"], sale: false, description: "Complete study desk set. Choose from 3 different styles.", features: ["Desk set", "Multiple styles", "Ample workspace", "Modern design"] }
+        ];
+
+        let cart = JSON.parse(localStorage.getItem('roindiCart')) || [];
+        let currentCategory = 'all';
+        let currentSubcategory = 'all';
+        let currentSearch = '';
+        let currentGalleryImages = [];
+        let currentGalleryIndex = 0;
+        let pendingOrderMessage = '';
+
+        const categoryIcons = {
+            'tv-stands': 'fa-tv',
+            'tables': 'fa-utensils',
+            'dining': 'fa-utensil-spoon',
+            'beds': 'fa-bed',
+            'sofas': 'fa-couch',
+            'dressing': 'fa-mirror',
+            'wardrobes': 'fa-wardrobe',
+            'extra': 'fa-box'
+        };
+
+        function getSubcategories(category) {
+            if (category === 'all') return ['all'];
+            const filtered = products.filter(p => p.category === category);
+            const subcats = ['all', ...new Set(filtered.map(p => p.subcategory))];
+            return subcats;
+        }
+
+        function renderFilters() {
+            const categories = ['all', 'tv-stands', 'tables', 'dining', 'wardrobes', 'beds', 'sofas', 'dressing', 'extra'];
+            const categoryNames = { all: 'All', 'tv-stands': 'TV Stands', tables: 'Tables', dining: 'Dining Sets', wardrobes: 'Wardrobes', beds: 'Beds', sofas: 'Sofas & Seats', dressing: 'Dressing Tables', extra: 'Extra Items' };
+            
+            const categoryHTML = categories.map(cat => `
+                <button class="filter-btn ${currentCategory === cat ? 'active' : ''}" data-category="${cat}">
+                    <i class="fas ${categoryIcons[cat] || 'fa-grid'}"></i> ${categoryNames[cat]}
+                </button>
+            `).join('');
+            document.getElementById('categoryFilters').innerHTML = categoryHTML;
+            
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    currentCategory = btn.getAttribute('data-category');
+                    currentSubcategory = 'all';
+                    renderFilters();
+                    updateSubcategoryFilters();
+                    filterAndDisplayProducts();
+                });
+            });
+            
+            updateSubcategoryFilters();
+        }
+        
+        function updateSubcategoryFilters() {
+            const subcategories = getSubcategories(currentCategory);
+            const subFilterDiv = document.getElementById('subcategoryFilters');
+            
+            if (currentCategory !== 'all' && subcategories.length > 1) {
+                const subcategoryHTML = subcategories.map(sub => `
+                    <button class="subfilter-btn ${currentSubcategory === sub ? 'active' : ''}" data-subcategory="${sub}">
+                        ${sub === 'all' ? '<i class="fas fa-list"></i> All Types' : `<i class="fas ${getSubcategoryIcon(sub)}"></i> ${sub}`}
+                    </button>
+                `).join('');
+                subFilterDiv.innerHTML = subcategoryHTML;
+                subFilterDiv.classList.add('active');
+                
+                document.querySelectorAll('.subfilter-btn').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        currentSubcategory = btn.getAttribute('data-subcategory');
+                        updateSubcategoryFilters();
+                        filterAndDisplayProducts();
+                    });
+                });
+            } else {
+                subFilterDiv.classList.remove('active');
+            }
+        }
+        
+        function getSubcategoryIcon(subcategory) {
+            if (subcategory.includes('4ft')) return 'fa-ruler';
+            if (subcategory.includes('5ft')) return 'fa-ruler-combined';
+            if (subcategory.includes('6ft')) return 'fa-ruler-vertical';
+            if (subcategory.includes('Curved')) return 'fa-arc';
+            if (subcategory.includes('Round')) return 'fa-circle';
+            if (subcategory.includes('Square')) return 'fa-square';
+            if (subcategory.includes('Glass')) return 'fa-wine-glass-alt';
+            if (subcategory.includes('Marble')) return 'fa-gem';
+            if (subcategory.includes('Dining')) return 'fa-utensil-spoon';
+            if (subcategory.includes('Wardrobes')) return 'fa-wardrobe';
+            if (subcategory.includes('Bunk')) return 'fa-bed';
+            if (subcategory.includes('Moket')) return 'fa-crown';
+            if (subcategory.includes('King')) return 'fa-crown';
+            if (subcategory.includes('L-Shape')) return 'fa-shape';
+            if (subcategory.includes('Conference')) return 'fa-chair';
+            if (subcategory.includes('Dressing')) return 'fa-mirror';
+            if (subcategory.includes('Console')) return 'fa-table';
+            if (subcategory.includes('Center')) return 'fa-table';
+            if (subcategory.includes('3-Seater')) return 'fa-couch';
+            if (subcategory.includes('6-Seater')) return 'fa-couch';
+            return 'fa-tag';
+        }
+
+        function filterAndDisplayProducts() {
+            let filtered = products.filter(product => {
+                const matchesCategory = currentCategory === 'all' || product.category === currentCategory;
+                const matchesSubcategory = currentSubcategory === 'all' || product.subcategory === currentSubcategory;
+                const matchesSearch = product.name.toLowerCase().includes(currentSearch.toLowerCase()) ||
+                                     product.subcategory.toLowerCase().includes(currentSearch.toLowerCase());
+                return matchesCategory && matchesSubcategory && matchesSearch;
+            });
+            
+            displayProducts(filtered);
+            document.getElementById('productsCount').innerHTML = `Showing ${filtered.length} products`;
+        }
+
+        function displayProducts(productsToShow) {
+            const grid = document.getElementById('productsGrid');
+            if (productsToShow.length === 0) {
+                grid.innerHTML = '<div style="grid-column:1/-1; text-align:center; padding:60px;"><i class="fas fa-search" style="font-size:50px; color:#ccc;"></i><h3>No products found</h3><p>Try adjusting your search or filter</p></div>';
+                return;
+            }
+            
+            grid.innerHTML = productsToShow.map(product => {
+                const defaultVariant = product.variants[0];
+                const price = product.prices[defaultVariant];
+                return `
+                    <div class="product-card" onclick="openProductDetail(${product.id})">
+                        ${product.sale ? '<div class="sale-badge">SALE</div>' : ''}
+                        ${product.isNew ? '<div class="new-badge">NEW</div>' : ''}
+                        <img class="product-img" src="${product.img}" alt="${product.name}" onerror="this.src='images/placeholder.jpg'">
+                        <div class="product-info">
+                            <div class="product-category"><i class="fas ${categoryIcons[product.category]}"></i> ${product.category === 'sofas' ? 'SOFAS & SEATS' : product.category.toUpperCase()}</div>
+                            <div class="product-title">${product.name}</div>
+                            <div class="product-subcategory"><i class="fas ${getSubcategoryIcon(product.subcategory)}"></i> ${product.subcategory}</div>
+                            <div class="price">
+                                ${product.oldPrice ? `<span class="old-price">KSh ${product.oldPrice[defaultVariant].toLocaleString()}</span>` : ''}
+                                <span class="current-price">KSh ${price.toLocaleString()}</span>
+                            </div>
+                            <span class="view-details">View Details →</span>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function openProductDetail(productId) {
+            const product = products.find(p => p.id === productId);
+            const modal = document.getElementById('productModal');
+            const content = document.getElementById('productDetailContent');
+            const defaultVariant = product.variants[0];
+            const price = product.prices[defaultVariant];
+            const galleryImages = product.galleryImages || [product.img];
+            
+            window.currentProductGallery = galleryImages;
+            
+            content.innerHTML = `
+                <div class="product-detail-grid">
+                    <div>
+                        <img class="detail-img" id="mainDetailImage" src="${product.img}" alt="${product.name}" onclick="openImageGallery(0)" onerror="this.src='images/placeholder.jpg'">
+                        <div class="gallery-thumbnails" id="galleryThumbnails">
+                            ${galleryImages.map((img, idx) => `
+                                <img class="gallery-thumb ${idx === 0 ? 'active' : ''}" src="${img}" onclick="changeMainImage(${idx})" onerror="this.src='images/placeholder.jpg'">
+                            `).join('')}
+                        </div>
+                    </div>
+                    <div>
+                        <div class="detail-category"><i class="fas ${categoryIcons[product.category]}"></i> ${product.category === 'sofas' ? 'SOFAS & SEATS' : product.category.toUpperCase()} / ${product.subcategory}</div>
+                        <h1 class="detail-title">${product.name}</h1>
+                        <div class="detail-price">
+                            ${product.oldPrice ? `<span class="old-price">KSh ${product.oldPrice[defaultVariant].toLocaleString()}</span>` : ''}
+                            <span class="current-price" style="font-size:32px;">KSh ${price.toLocaleString()}</span>
+                        </div>
+                        <select class="variant-select" id="detailVariant">
+                            ${product.variants.map(v => `<option value="${v}" data-price="${product.prices[v]}">${v} - KSh ${product.prices[v].toLocaleString()}</option>`).join('')}
+                        </select>
+                        <p class="detail-description">${product.description}</p>
+                        <h4>Features:</h4>
+                        <ul class="detail-features">
+                            ${product.features.map(f => `<li><i class="fas fa-check" style="color:#2e7d32;"></i> ${f}</li>`).join('')}
+                        </ul>
+                        <button class="add-to-cart-detail" onclick="addToCartFromDetail(${product.id})"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        <button class="add-to-cart-detail whatsapp-order" onclick="openWhatsAppOrder(${product.id})"><i class="fab fa-whatsapp"></i> Order Now on WhatsApp</button>
+                    </div>
+                </div>
+            `;
+            modal.style.display = 'flex';
+            
+            const variantSelect = document.getElementById('detailVariant');
+            variantSelect.onchange = () => {
+                const selectedOption = variantSelect.options[variantSelect.selectedIndex];
+                const newPrice = selectedOption.getAttribute('data-price');
+                const priceSpan = document.querySelector('.detail-price .current-price');
+                priceSpan.innerHTML = `KSh ${parseInt(newPrice).toLocaleString()}`;
+            };
+        }
+        
+        function changeMainImage(index) {
+            const images = window.currentProductGallery;
+            if (images && images[index]) {
+                document.getElementById('mainDetailImage').src = images[index];
+                document.querySelectorAll('.gallery-thumb').forEach((thumb, i) => {
+                    if (i === index) thumb.classList.add('active');
+                    else thumb.classList.remove('active');
+                });
+                currentGalleryIndex = index;
+            }
+        }
+        
+        function openImageGallery(index) {
+            currentGalleryImages = window.currentProductGallery;
+            currentGalleryIndex = index;
+            const modal = document.getElementById('imageModal');
+            const modalImg = document.getElementById('modalImage');
+            modalImg.src = currentGalleryImages[currentGalleryIndex];
+            modal.style.display = 'flex';
+        }
+        
+        function closeImageGallery() {
+            document.getElementById('imageModal').style.display = 'none';
+        }
+        
+        function navigateGallery(direction) {
+            currentGalleryIndex += direction;
+            if (currentGalleryIndex < 0) currentGalleryIndex = currentGalleryImages.length - 1;
+            if (currentGalleryIndex >= currentGalleryImages.length) currentGalleryIndex = 0;
+            document.getElementById('modalImage').src = currentGalleryImages[currentGalleryIndex];
+        }
+        
+        function addToCartFromDetail(productId) {
+            const product = products.find(p => p.id === productId);
+            const variantSelect = document.getElementById('detailVariant');
+            const selectedVariant = variantSelect.value;
+            const price = product.prices[selectedVariant];
+            
+            const existingItem = cart.find(item => item.id === productId && item.selectedVariant === selectedVariant);
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({
+                    id: product.id,
+                    name: product.name,
+                    selectedVariant: selectedVariant,
+                    price: price,
+                    quantity: 1,
+                    img: product.img
+                });
+            }
+            updateCartUI();
+            showNotification(`${product.name} (${selectedVariant}) added to cart!`);
+            document.getElementById('productModal').style.display = 'none';
+        }
+        
+        function openWhatsAppOrder(productId) {
+            const product = products.find(p => p.id === productId);
+            const variantSelect = document.getElementById('detailVariant');
+            const selectedVariant = variantSelect.value;
+            const price = product.prices[selectedVariant];
+            
+            pendingOrderMessage = `*ROINDI FURNITURES ORDER*%0A%0A*Product Details:*%0AProduct: ${product.name}%0AVariant: ${selectedVariant}%0APrice: KSh ${price.toLocaleString()}%0A%0A*Customer Details:*%0AName: [Your Name]%0APhone: [Your Phone]%0ADelivery Location: [Your Address]%0A%0A*Additional Information:* [Your Message]%0A%0APlease confirm availability and delivery.`;
+            
+            document.getElementById('customerName').value = '';
+            document.getElementById('customerPhone').value = '';
+            document.getElementById('customerLocation').value = '';
+            document.getElementById('orderDescription').value = '';
+            document.getElementById('whatsappModal').style.display = 'flex';
+        }
+
+        function updateCartUI() {
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            document.getElementById('cartCount').innerText = totalItems;
+            localStorage.setItem('roindiCart', JSON.stringify(cart));
+        }
+
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.style.cssText = `
+                position: fixed;
+                bottom: 20px;
+                right: 20px;
+                background: #2e7d32;
+                color: white;
+                padding: 15px 25px;
+                border-radius: 10px;
+                z-index: 2001;
+                animation: fadeInOut 3s ease;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            `;
+            notification.innerHTML = `<i class="fas fa-check-circle"></i> ${message}`;
+            document.body.appendChild(notification);
+            setTimeout(() => notification.remove(), 3000);
+        }
+
+        function displayCart() {
+            const cartItemsDiv = document.getElementById('cartItems');
+            const cartTotalDiv = document.getElementById('cartTotal');
+            
+            if (cart.length === 0) {
+                cartItemsDiv.innerHTML = '<div style="text-align:center; padding:40px;"><i class="fas fa-shopping-bag" style="font-size:50px; color:#ccc;"></i><p>Your cart is empty</p><p>Add some beautiful furniture!</p></div>';
+                cartTotalDiv.innerHTML = 'Total: KSh 0';
+                return;
+            }
+            
+            let total = 0;
+            cartItemsDiv.innerHTML = cart.map((item, index) => {
+                const itemTotal = item.price * item.quantity;
+                total += itemTotal;
+                return `
+                    <div class="cart-item">
+                        <div style="flex:1;">
+                            <strong>${item.name}</strong><br>
+                            <small style="color:#666;">${item.selectedVariant}</small><br>
+                            <small>KSh ${item.price.toLocaleString()} each</small>
+                            <div style="margin-top:10px;">
+                                <button onclick="updateQuantity(${index}, -1)" style="background:#f0f0f0; border:none; width:30px; height:30px; border-radius:5px; cursor:pointer;">-</button>
+                                <span style="margin:0 12px;">${item.quantity}</span>
+                                <button onclick="updateQuantity(${index}, 1)" style="background:#f0f0f0; border:none; width:30px; height:30px; border-radius:5px; cursor:pointer;">+</button>
+                            </div>
+                        </div>
+                        <div style="text-align:right;">
+                            <strong style="color:#2e7d32;">KSh ${itemTotal.toLocaleString()}</strong><br>
+                            <button onclick="removeFromCart(${index})" style="color:#d32f2f; background:none; border:none; margin-top:8px; cursor:pointer; font-size:12px;">Remove</button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+            
+            cartTotalDiv.innerHTML = `Total: KSh ${total.toLocaleString()}`;
+        }
+        
+        function updateQuantity(index, change) {
+            cart[index].quantity += change;
+            if (cart[index].quantity <= 0) {
+                cart.splice(index, 1);
+            }
+            updateCartUI();
+            displayCart();
+        }
+        
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            updateCartUI();
+            displayCart();
+        }
+
+        function sendOrderToWhatsApp() {
+            if (cart.length === 0) {
+                alert('Your cart is empty!');
+                return;
+            }
+            
+            let orderDetails = '';
+            let total = 0;
+            cart.forEach((item, i) => {
+                const itemTotal = item.price * item.quantity;
+                total += itemTotal;
+                orderDetails += `%0A${i+1}. ${item.name}%0A   ${item.selectedVariant}%0A   Quantity: ${item.quantity} × KSh ${item.price.toLocaleString()} = KSh ${itemTotal.toLocaleString()}%0A`;
+            });
+            
+            pendingOrderMessage = `*ROINDI FURNITURES ORDER*%0A%0A*Order Details:*${orderDetails}%0A*TOTAL:* KSh ${total.toLocaleString()}%0A%0A*Customer Details:*%0AName: [Your Name]%0APhone: [Your Phone]%0ADelivery Location: [Your Address]%0A%0A*Additional Information:* [Your Message]%0A%0AThank you for shopping with Roindi Furnitures!`;
+            
+            document.getElementById('customerName').value = '';
+            document.getElementById('customerPhone').value = '';
+            document.getElementById('customerLocation').value = '';
+            document.getElementById('orderDescription').value = '';
+            document.getElementById('whatsappModal').style.display = 'flex';
+        }
+
+        function confirmSendWhatsApp() {
+            const name = document.getElementById('customerName').value.trim();
+            const phone = document.getElementById('customerPhone').value.trim();
+            const location = document.getElementById('customerLocation').value.trim();
+            const description = document.getElementById('orderDescription').value.trim();
+            
+            if (!name || !phone || !location) {
+                alert('Please fill in all required fields (Name, Phone, and Delivery Location)');
+                return;
+            }
+            
+            let finalMessage = pendingOrderMessage.replace('[Your Name]', name);
+            finalMessage = finalMessage.replace('[Your Phone]', phone);
+            finalMessage = finalMessage.replace('[Your Address]', location);
+            finalMessage = finalMessage.replace('[Your Message]', description || 'No additional details');
+            finalMessage = finalMessage.replace(/\[.*?\]/g, '');
+            
+            window.open(`https://wa.me/254719173039?text=${finalMessage}`, '_blank');
+            document.getElementById('whatsappModal').style.display = 'none';
+            
+            if (cart.length > 0) {
+                cart = [];
+                updateCartUI();
+            }
+        }
+
+        function showPage(page) {
+            document.getElementById('homePage').style.display = 'none';
+            document.getElementById('aboutPage').style.display = 'none';
+            document.getElementById('privacyPage').style.display = 'none';
+            
+            if (page === 'home') {
+                document.getElementById('homePage').style.display = 'block';
+            } else if (page === 'about') {
+                document.getElementById('aboutPage').style.display = 'block';
+            } else if (page === 'privacy') {
+                document.getElementById('privacyPage').style.display = 'block';
+            }
+            
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('data-page') === page) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        // Event Listeners
+        document.getElementById('searchInput').addEventListener('input', (e) => {
+            currentSearch = e.target.value;
+            filterAndDisplayProducts();
+        });
+        
+        document.getElementById('cartIcon').onclick = () => {
+            displayCart();
+            document.getElementById('cartModal').style.display = 'flex';
+        };
+        
+        document.getElementById('whatsappCheckoutBtn').onclick = sendOrderToWhatsApp;
+        document.getElementById('confirmWhatsappSend').onclick = confirmSendWhatsApp;
+        document.getElementById('cancelWhatsappSend').onclick = () => {
+            document.getElementById('whatsappModal').style.display = 'none';
+        };
+        
+        document.querySelectorAll('.close-modal, .product-modal, .cart-modal').forEach(el => {
+            el.onclick = (e) => {
+                if (e.target === el || e.target.classList.contains('close-modal')) {
+                    document.getElementById('productModal').style.display = 'none';
+                    document.getElementById('cartModal').style.display = 'none';
+                }
+            };
+        });
+        
+        document.querySelectorAll('.close-image-modal, .image-modal').forEach(el => {
+            el.onclick = (e) => {
+                if (e.target === el || e.target.classList.contains('close-image-modal')) {
+                    closeImageGallery();
+                }
+            };
+        });
+        
+        document.getElementById('galleryPrev').onclick = () => navigateGallery(-1);
+        document.getElementById('galleryNext').onclick = () => navigateGallery(1);
+        
+        document.getElementById('menuToggle').onclick = () => {
+            document.getElementById('navLinks').classList.toggle('active');
+        };
+        
+        document.querySelectorAll('.nav-links a, footer a[data-page]').forEach(link => {
+            link.onclick = (e) => {
+                const page = link.getAttribute('data-page');
+                if (page) {
+                    e.preventDefault();
+                    showPage(page);
+                    document.getElementById('navLinks').classList.remove('active');
+                    if (page === 'home') {
+                        window.scrollTo({ top: 0, behavior: 'smooth' });
+                    }
+                }
+            };
+        });
+        
+        // Initialize
+        renderFilters();
+        filterAndDisplayProducts();
+        updateCartUI();
+        
+        window.openProductDetail = openProductDetail;
+        window.addToCartFromDetail = addToCartFromDetail;
+        window.openWhatsAppOrder = openWhatsAppOrder;
+        window.updateQuantity = updateQuantity;
+        window.removeFromCart = removeFromCart;
+        window.changeMainImage = changeMainImage;
+        window.openImageGallery = openImageGallery;
+        
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes fadeInOut {
+                0% { opacity: 0; transform: translateY(20px); }
+                15% { opacity: 1; transform: translateY(0); }
+                85% { opacity: 1; transform: translateY(0); }
+                100% { opacity: 0; transform: translateY(-20px); }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
